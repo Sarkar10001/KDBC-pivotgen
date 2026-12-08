@@ -4,9 +4,13 @@ KDBC PivotGen integrates Google Gemini directly into Microsoft Excel as a native
 
 ## Demo Video
 
-<!-- Keep your uploaded https://github.com/user-attachments/assets/... video link here -->
 
----
+
+
+
+
+
+
 
 ## Quick Installation (End Users)
 
