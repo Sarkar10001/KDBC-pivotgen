@@ -4,8 +4,6 @@ KDBC PivotGen brings Gemini directly into Microsoft Excel as a native task pane 
 
 ## Demo Video
 
-<!-- Drag and drop your recorded .mp4 file here on GitHub's web editor in Step 4 -->
-
 ## Quick Installation (End Users)
 
 **Download and run the installer only—no coding, Python setup, or manual file copying required.**
