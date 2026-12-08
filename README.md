@@ -1,24 +1,24 @@
-# KDBC PivotGen — AI-Powered Excel Dashboard & Report Automation Add-In
+# KDBC PivotGen — AI-Powered Excel Automation & Dashboard Add-In
 
-**KDBC PivotGen** is a native Microsoft Excel desktop add-in that turns natural-language prompts and reference templates into live-formula KPI scorecards, PivotTables, PivotCharts, interactive slicers, and formatted tables.
+KDBC PivotGen brings Gemini directly into Microsoft Excel as a native task pane add-in. Generate multi-chart executive dashboards, replicate reference dashboard mockups, write live formulas, apply conditional formatting, and revert any AI action with **`Ctrl + Z`**.
 
----
+## Demo Video
 
-## Download & Installation
+<!-- Drag and drop your recorded .mp4 file here on GitHub's web editor in Step 4 -->
 
-1. Close **Microsoft Excel** completely.
-2. Go to the **[Releases](https://github.com/Sarkar10001/KDBC-pivotgen/releases/latest)** page and download **`KDBC_PivotGen_Setup.exe`**.
-3. Run the installer and follow the setup wizard.
-4. Open Excel, go to **Home → KDBC PivotGen**, click **Key**, and enter your Google Gemini API key.
+## Quick Installation (End Users)
 
----
+**Download and run the installer only—no coding, Python setup, or manual file copying required.**
 
-## License & Terms of Use (Proprietary Software)
+1. Open the **[Releases](https://github.com/Sarkar10001/KDBC-pivotgen/releases)** page on the right.
+2. Download **`KDBC_PivotGen_Setup.exe`** from the latest release.
+3. Run **`KDBC_PivotGen_Setup.exe`** and open Microsoft Excel.
+4. Click **KDBC PivotGen** on the **Home** ribbon, click **Key**, and paste your Gemini API key.
 
-**Copyright © 2026 Anirban Sarkar. All Rights Reserved.**
+## Key Features
 
-By downloading, installing, or using **KDBC PivotGen** (`KDBC_PivotGen_Setup.exe`), you agree to the following terms:
-
-- **Permitted Use:** You are granted a non-exclusive, non-transferable license to download, install, and use the compiled application for personal or internal analytical work in Microsoft Excel.
-- **No Copying or Redistribution:** You may **not** copy, share, host, upload, sublicense, rent, or redistribute the installer or any installed files to third parties.
-- **No Modification or Reverse Engineering:** You may **not** modify, decompile, disassemble, extract, or reverse-engineer any part of this software.
+- **Reference-to-Dashboard Cloning (`Ref`):** Upload any dashboard screenshot or reference workbook to replicate its KPI strip, `1-3-1` bento chart layout, and slicer grid onto your dataset.
+- **6 Built-In Dashboard Layouts:** Supports *Executive*, *Spotlight*, *Split KPI*, *Financial Scorecard*, *Distribution*, and *Reference (1-3-1 Bento)* templates with live Excel formulas.
+- **In-Place Dashboard Editing:** Add connected slicers or switch chart types (`bar`, `column`, `line`, `area`, `pie`, `doughnut`) directly on your active sheet without spawning duplicate tabs.
+- **Spreadsheet Automation:** Insert calculated columns, append summary rows, sort/filter tables, and apply multi-rule conditional formatting (data bars, color scales, threshold highlights).
+- **Instant `Ctrl + Z` Undo:** Pre-action workbook snapshots let you press `Ctrl + Z` in Excel to undo any AI-generated change.

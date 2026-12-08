@@ -1,0 +1,21 @@
+# Secrets (never upload your Gemini API key)
+config.json
+.env
+
+# Python & PyInstaller build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# C# / Visual Studio build outputs
+KdbcExcelAddin/bin/
+KdbcExcelAddin/obj/
+.vs/
+
+# Packaging & installer outputs
+release_pkg/
+installer_output/
+Output/
+*.exe
